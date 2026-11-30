@@ -9,7 +9,7 @@ export const Route = createFileRoute("/seminario")({
   head: () => ({
     meta: [
       { title: "Seminário Nacional de Etnodesenvolvimento — Região Metropolitana de Porto Alegre-RS/Brasil 2026" },
-      { name: "description", content: "Outubro de 2026 · Região Metropolitana de Porto Alegre/RS — Ancestralidade, Território e Desenvolvimento para um Brasil Plural. In Memoriam Jorge da Silva Nascimento." },
+      { name: "description", content: " Novembro/ Dezembro 2026· Região Metropolitana de Porto Alegre/RS — Ancestralidade, Território e Desenvolvimento para um Brasil Plural. In Memoriam Jorge da Silva Nascimento." },
       { property: "og:title", content: "Seminário Nacional de Etnodesenvolvimento" },
       { property: "og:description", content: "Ancestralidade, Território e Desenvolvimento para um Brasil Plural — Região Metropolitana de Porto Alegre-RS/Brasil, Outubro de 2026" },
     ],
