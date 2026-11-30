@@ -313,7 +313,10 @@ function Seminario() {
             </div>
             <div>
               <div className="text-xs uppercase tracking-widest text-ink/50">Onde</div>
-              <div className="text-xl font-bold mt-1">Região Metropolitana de Porto Alegre — RS/Brasil</div>
+              <div className="text-xl font-bold mt-1">Santa Maria</div>
+              <div className="text-sm mt-1 text-ink/70">Julho — FEICOOP — Feira Internacional do Cooperativismo e da Economia Solidária</div>
+              <div className="text-xl font-bold mt-4">Porto Alegre e Região Metropolitana</div>
+              <div className="text-sm mt-1 text-ink/70">Novembro-Dezembro</div>
             </div>
             <a href="#inscricao" className="ml-auto bg-ink text-cream px-8 py-4 text-sm font-bold rounded-sm hover:opacity-90 transition">INSCREVA-SE GRATUITAMENTE →</a>
           </div>
