@@ -1,8 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import gilcianeImg from "@/assets/gilciane_neves.webp";
-import lucasImg from "@/assets/lucas_alberto_santos.webp";
-import pauloImg from "@/assets/paulo_azarias.webp";
+// import gilcianeImg from "@/assets/gilciane_neves.webp";
+// import lucasImg from "@/assets/lucas_alberto_santos.webp";
+// import pauloImg from "@/assets/paulo_azarias.webp";
 import jorjaoImg from "@/assets/jorjao.webp";
 
 export const Route = createFileRoute("/seminario")({
@@ -11,7 +11,7 @@ export const Route = createFileRoute("/seminario")({
       { title: "Seminário Nacional de Etnodesenvolvimento — Região Metropolitana de Porto Alegre-RS/Brasil 2026" },
       { name: "description", content: " Novembro/ Dezembro 2026· Região Metropolitana de Porto Alegre/RS — Ancestralidade, Território e Desenvolvimento para um Brasil Plural. In Memoriam Jorge da Silva Nascimento." },
       { property: "og:title", content: "Seminário Nacional de Etnodesenvolvimento" },
-      { property: "og:description", content: "Ancestralidade, Território e Desenvolvimento para um Brasil Plural — Região Metropolitana de Porto Alegre-RS/Brasil, Outubro de 2026" },
+      { property: "og:description", content: "Ancestralidade, Território e Desenvolvimento para um Brasil Plural — Região Metropolitana de Porto Alegre-RS/Brasil, Novembro-Dezembro de 2026" },
     ],
   }),
   component: Seminario,
@@ -122,25 +122,25 @@ const trackBg: Record<Track, string> = {
   5: "bg-track-5",
 };
 
-const day1: Block[] = [
-  { title: "Em breve", track: 4, rows: 1 },
-  { title: "Em breve", track: 5, rows: 1 },
-  { title: "Em breve", track: 1, rows: 2 },
-  { title: "Em breve", track: 2, rows: 2 },
-  { title: "Em breve", track: 2, rows: 1 },
-  { title: "Em breve", track: 3, rows: 2 },
-  { title: "Em breve", track: 5, rows: 1 },
-];
-
-type Speaker = {
-  img: string;
-};
-
-const speakers: Speaker[] = [
-  { img: gilcianeImg },
-  { img: lucasImg },
-  { img: pauloImg },
-];
+// const day1: Block[] = [
+//   { title: "Em breve", track: 4, rows: 1 },
+//   { title: "Em breve", track: 5, rows: 1 },
+//   { title: "Em breve", track: 1, rows: 2 },
+//   { title: "Em breve", track: 2, rows: 2 },
+//   { title: "Em breve", track: 2, rows: 1 },
+//   { title: "Em breve", track: 3, rows: 2 },
+//   { title: "Em breve", track: 5, rows: 1 },
+// ];
+//
+// type Speaker = {
+//   img: string;
+// };
+//
+// const speakers: Speaker[] = [
+//   { img: gilcianeImg },
+//   { img: lucasImg },
+//   { img: pauloImg },
+// ];
 
 const eixosTematicos = [
   "Políticas públicas",
@@ -267,8 +267,8 @@ function Seminario() {
           <div className="hidden md:flex gap-6 text-sm font-medium text-ink/70">
             <a href="#sobre" className="hover:text-ink">Sobre</a>
             <a href="#homenageado" className="hover:text-ink">Homenageado</a>
-            <a href="#programacao" className="hover:text-ink">Programação</a>
-            <a href="#palestrantes" className="hover:text-ink">Palestrantes</a>
+            {/* <a href="#programacao" className="hover:text-ink">Programação</a> */}
+            {/* <a href="#palestrantes" className="hover:text-ink">Palestrantes</a> */}
             <a href="#local" className="hover:text-ink">Local</a>
           </div>
           <div className="flex items-center gap-1 sm:gap-3 overflow-x-auto">
@@ -309,7 +309,7 @@ function Seminario() {
           <div className="mt-16 flex flex-wrap gap-10 items-end">
             <div>
               <div className="text-xs uppercase tracking-widest text-ink/50">Quando</div>
-              <div className="text-xl font-bold mt-1">Em Outubro · 2026</div>
+              <div className="text-xl font-bold mt-1">Novembro-Dezembro de 2026</div>
             </div>
             <div>
               <div className="text-xs uppercase tracking-widest text-ink/50">Onde</div>
@@ -370,6 +370,7 @@ function Seminario() {
         </p>
       </section>
 
+      {/* SECOES 04 AGENDA E 05 CONVIDADOS ESCONDIDAS
       <section id="programacao" className="py-20 md:py-28 border-y" style={{ backgroundColor: "#f7f3e8", borderColor: "rgba(31,30,58,0.1)", color: "#1f1e3a" }}>
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-wrap items-end justify-between gap-4 mb-10">
@@ -416,8 +417,10 @@ function Seminario() {
         </div>
       </section>
 
+      */}
+
       <section className="max-w-7xl mx-auto px-6 py-20 md:py-28">
-        <div className="text-xs font-bold uppercase tracking-[0.25em] text-accent">06 / Eixos Temáticos</div>
+        <div className="text-xs font-bold uppercase tracking-[0.25em] text-accent">04 / Eixos Temáticos</div>
         <h2 className="mt-3 text-4xl md:text-5xl text-ink mb-10">O que vamos debater</h2>
         <div className="flex flex-wrap gap-2">
           {eixosTematicos.map((t) => (
@@ -429,7 +432,7 @@ function Seminario() {
       <section id="local" className="bg-cream border-t border-ink/10">
         <div className="max-w-7xl mx-auto px-6 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
           <div>
-            <div className="text-xs font-bold uppercase tracking-[0.25em] text-accent">07 / Local</div>
+            <div className="text-xs font-bold uppercase tracking-[0.25em] text-accent">05 / Local</div>
             <h2 className="mt-3 text-4xl md:text-5xl text-ink">Região Metropolitana de Porto Alegre, RS</h2>
             <p className="mt-6 text-lg text-ink/70 leading-relaxed">
              O seminário acontece na Região Metropolitana de Porto Alegre, em espaços com infraestrutura completa de acessibilidade.
@@ -454,7 +457,7 @@ function Seminario() {
 
       <section id="inscricao" className="py-20 md:py-28" style={{ backgroundColor: "#1f1e3a", color: "#f7f3e8" }}>
         <div className="max-w-3xl mx-auto px-6">
-          <div className="text-xs font-bold uppercase tracking-[0.25em]" style={{ color: "#e74c3c" }}>08 / Inscrição</div>
+          <div className="text-xs font-bold uppercase tracking-[0.25em]" style={{ color: "#e74c3c" }}>06 / Inscrição</div>
           <h2 className="mt-3 text-4xl md:text-6xl" style={{ color: "#f7f3e8" }}>Garanta sua vaga.</h2>
           <p className="mt-4 text-lg opacity-70">Preencha o cadastro abaixo. Vagas limitadas.</p>
 
@@ -500,7 +503,7 @@ function Seminario() {
 
       <section id="certificado" className="py-20 md:py-28 bg-cream border-b border-ink/10">
         <div className="max-w-3xl mx-auto px-6">
-          <div className="text-xs font-bold uppercase tracking-[0.25em] text-accent">09 / Certificado</div>
+          <div className="text-xs font-bold uppercase tracking-[0.25em] text-accent">07 / Certificado</div>
           <h2 className="mt-3 text-4xl md:text-6xl text-ink">Solicitar certificado de participação.</h2>
           <p className="mt-4 text-lg text-ink/70">Informe o nome que deve constar no certificado.</p>
 
