@@ -9,9 +9,9 @@ export const Route = createFileRoute("/seminario")({
   head: () => ({
     meta: [
       { title: "Seminário Nacional de Etnodesenvolvimento — Região Metropolitana de Porto Alegre-RS/Brasil 2026" },
-      { name: "description", content: " Novembro/ Dezembro 2026· Região Metropolitana de Porto Alegre/RS — Ancestralidade, Território e Desenvolvimento para um Brasil Plural. In Memoriam Jorge da Silva Nascimento." },
+      { name: "description", content: " Julho-Novembro-Dezembro de 2026 · Região Metropolitana de Porto Alegre/RS — Ancestralidade, Território e Desenvolvimento para um Brasil Plural. In Memoriam Jorge da Silva Nascimento." },
       { property: "og:title", content: "Seminário Nacional de Etnodesenvolvimento" },
-      { property: "og:description", content: "Ancestralidade, Território e Desenvolvimento para um Brasil Plural — Região Metropolitana de Porto Alegre-RS/Brasil, Novembro-Dezembro de 2026" },
+      { property: "og:description", content: "Ancestralidade, Território e Desenvolvimento para um Brasil Plural — Região Metropolitana de Porto Alegre-RS/Brasil, Julho-Novembro-Dezembro de 2026" },
     ],
   }),
   component: Seminario,
@@ -309,7 +309,7 @@ function Seminario() {
           <div className="mt-16 flex flex-wrap gap-10 items-end">
             <div>
               <div className="text-xs uppercase tracking-widest text-ink/50">Quando</div>
-              <div className="text-xl font-bold mt-1">Novembro-Dezembro de 2026</div>
+              <div className="text-xl font-bold mt-1">Julho-Novembro-Dezembro de 2026</div>
             </div>
             <div>
               <div className="text-xs uppercase tracking-widest text-ink/50">Onde</div>
