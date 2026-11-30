@@ -306,7 +306,7 @@ function Seminario() {
           <p className="mt-10 text-2xl md:text-3xl font-light max-w-4xl text-ink/80 leading-snug">
             Ancestralidade, território e desenvolvimento para um Brasil plural
           </p>
-          <div className="mt-16 flex flex-wrap gap-10 items-end">
+          <div className="mt-16 flex flex-wrap gap-10 items-start">
             <div>
               <div className="text-xs uppercase tracking-widest text-ink/50">Quando</div>
               <div className="text-xl font-bold mt-1">Julho-Novembro-Dezembro de 2026</div>
@@ -318,7 +318,7 @@ function Seminario() {
               <div className="text-xl font-bold mt-4">Porto Alegre e Região Metropolitana</div>
               <div className="text-sm mt-1 text-ink/70">Novembro-Dezembro</div>
             </div>
-            <a href="#inscricao" className="ml-auto bg-ink text-cream px-8 py-4 text-sm font-bold rounded-sm hover:opacity-90 transition">INSCREVA-SE GRATUITAMENTE →</a>
+            <a href="#inscricao" className="ml-auto self-end bg-ink text-cream px-8 py-4 text-sm font-bold rounded-sm hover:opacity-90 transition">INSCREVA-SE GRATUITAMENTE →</a>
           </div>
         </div>
       </section>
